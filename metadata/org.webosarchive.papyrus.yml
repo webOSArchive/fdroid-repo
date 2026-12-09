@@ -1,0 +1,30 @@
+Categories:
+  - Reading
+License: BSD-3-Clause
+AuthorName: webOS Archive
+WebSite: https://github.com/codepoet80/webos-papyrus-ereader
+SourceCode: https://github.com/codepoet80/webos-papyrus-ereader
+IssueTracker: https://github.com/codepoet80/webos-papyrus-ereader/issues
+Changelog: https://github.com/codepoet80/webos-papyrus-ereader/releases
+AllowedAPKSigningKeys: 9546873669ad31e760a8338df4b011186376399c92aee3e928e9730edb203b04
+
+Name: Papyrus
+Summary: An ePub reader from webOS, with page turns, two-page spreads and sync
+Description: |-
+    Papyrus is an open-source ePub reader that began on the HP TouchPad. It pairs the
+    Enyo interface of the Kindle Beta app for webOS with pReader's pure-JavaScript ePub
+    engine, so it needs no accounts or services to read your own books.
+
+    * Import ePub files from your device into a library with covers, in a grid or a list.
+    * White, sepia and black themes, with a choice of font and size.
+    * A page-curl animation as you turn pages, and a two-page spread on wide screens.
+    * Table of contents, search within a book, bookmarks, and dictionary look-up.
+    * Your place is kept, and can sync between devices over WebDAV or a webOS Account.
+    * Optionally, discuss the page you're reading in Claude.
+
+    The same app runs on webOS devices and as a web app, and your reading position follows
+    you between them.
+
+    Papyrus's own code is BSD 3-Clause. Its interface comes from Amazon's Kindle Beta app
+    for webOS and its engine from pReader; those parts remain under their original authors'
+    terms, as described in the source.

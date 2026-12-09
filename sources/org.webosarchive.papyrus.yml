@@ -1,0 +1,5 @@
+# Where fetch-new.py finds Papyrus's releases: the newest on GitHub that isn't a draft.
+# Each release also carries the webOS .ipk; only the signed Android APK is taken.
+GitHub: codepoet80/webos-papyrus-ereader
+Assets:
+  - papyrus-*-release.apk
