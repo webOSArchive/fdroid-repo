@@ -1,0 +1,25 @@
+Categories:
+  - Time
+License: MIT
+AuthorName: webOS Archive
+WebSite: https://checkmate.wosa.link
+SourceCode: https://github.com/codepoet80/enyo2-checkmate
+IssueTracker: https://github.com/codepoet80/enyo2-checkmate/issues
+Changelog: https://github.com/codepoet80/enyo2-checkmate/releases
+AllowedAPKSigningKeys: 9546873669ad31e760a8338df4b011186376399c92aee3e928e9730edb203b04
+
+Name: Check Mate
+Summary: The simplest of to-do lists, synced between webOS, the web and Android
+Description: |-
+    Check Mate is a to-do list that began on webOS and now runs nearly anywhere: on
+    webOS and LuneOS devices, in any web browser, and on Android. Your list syncs
+    between all of them through the Check Mate service.
+
+    * Add, edit, complete and reorder tasks; swipe a task to edit or delete it.
+    * Sign in with a name and a chess move instead of an email address and password.
+    * Keeps working offline, and syncs your changes when you're back online.
+    * Use the public service at checkmate.wosa.link, or host your own: the service is
+      open source too.
+
+    No ads, no tracking, and no special permissions. Nothing you write is shared with
+    anyone else.

@@ -1,0 +1,5 @@
+# Where fetch-new.py finds Check Mate's releases: the newest on GitHub that isn't a draft.
+# Each release also carries the webOS .ipk and a web zip; only the signed Android APK is taken.
+GitHub: codepoet80/enyo2-checkmate
+Assets:
+  - checkmate-*-release.apk
