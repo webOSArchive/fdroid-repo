@@ -1,0 +1,31 @@
+Categories:
+  - Internet
+  - Reading
+License: MIT
+AuthorName: webOS Archive
+WebSite: https://feedspider.wosa.link
+SourceCode: https://github.com/codepoet80/FeedSpider2
+IssueTracker: https://github.com/codepoet80/FeedSpider2/issues
+Changelog: https://github.com/codepoet80/FeedSpider2/releases
+AllowedAPKSigningKeys: 9546873669ad31e760a8338df4b011186376399c92aee3e928e9730edb203b04
+
+Name: FeedSpider
+Summary: The webOS RSS reader, syncing with Feedly, InoReader, Nextcloud News and more
+Description: |-
+    FeedSpider is an RSS reader that began on webOS and now runs on webOS and LuneOS
+    devices, in any web browser, and on Android. It doesn't keep feeds itself: it reads
+    and syncs the subscriptions you already have with an RSS service, so your read and
+    starred articles match on every device.
+
+    * Works with BazQux Reader, Feedly, InoReader, Nextcloud News, Tiny Tiny RSS and The
+      Old Reader.
+    * Browse by folder or feed, mark articles read or unread, and star them.
+    * Read articles in the app, or open the original page in your browser.
+    * Save articles to Instapaper, or share them.
+
+    You need an account with one of the services above. Some of them (InoReader and The
+    Old Reader) are reached through the webOS Archive's proxy at feedspider.wosa.link,
+    since they don't allow web apps to call them directly. FeedSpider itself has no ads
+    and collects no data.
+
+    FeedSpider was written by Othello Ventures; the webOS Archive maintains it today.
